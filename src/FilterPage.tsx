@@ -86,7 +86,7 @@ export default function FilterPage() {
         />
       )}
 
-      {/*sidebar*/}
+      {/*sidebargit*/}
       <aside
         className={`
     fixed lg:static top-0 left-0 z-40
