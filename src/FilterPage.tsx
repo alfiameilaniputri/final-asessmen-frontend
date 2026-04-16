@@ -113,7 +113,7 @@ export default function FilterPage() {
             <LayoutDashboard className="w-5 h-5 text-white" />
           </div>
           <h1 className="font-semibold text-gray-800 tracking-tight">
-            Frontend Assessment
+            Region Filter
           </h1>
         </div>
 
